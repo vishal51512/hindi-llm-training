@@ -1,0 +1,695 @@
+{
+  "source": "https://huggingface.co/datasets/wikimedia/wikipedia",
+  "dataset": "wikimedia/wikipedia",
+  "config": "20231101.hi",
+  "offset": 1000,
+  "max_chars": 600,
+  "counts": [
+    96,
+    16,
+    24
+  ],
+  "sampled_docs": [
+    {
+      "id": "5296",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AA%E0%A4%B5%E0%A4%88"
+    },
+    {
+      "id": "5195",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A6%E0%A5%87%E0%A4%B5%E0%A4%A4%E0%A4%BE"
+    },
+    {
+      "id": "5165",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%97%E0%A4%BE%E0%A4%AF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%AE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0"
+    },
+    {
+      "id": "5050",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A5%80%E0%A4%B0%E0%A4%BE%20%28%E0%A4%A6%E0%A5%87%E0%A4%B5%E0%A5%80%29"
+    },
+    {
+      "id": "5166",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A8"
+    },
+    {
+      "id": "5197",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A6%E0%A5%87%E0%A4%B5%E0%A5%80"
+    },
+    {
+      "id": "5102",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A5%82%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE"
+    },
+    {
+      "id": "5330",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%97%E0%A4%A3%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A5%8D%E0%A4%AF"
+    },
+    {
+      "id": "5065",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%BF%E0%A4%A8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE"
+    },
+    {
+      "id": "5217",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%B2%E0%A5%80%E0%A4%B8%E0%A4%BF%E0%A4%AF%E0%A4%BE"
+    },
+    {
+      "id": "5227",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%B2%E0%A4%A4%20%E0%A4%AE%E0%A4%B9%E0%A4%AE%E0%A5%82%E0%A4%A6"
+    },
+    {
+      "id": "5225",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80%20%E0%A4%97%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%95%E0%A4%BE%E0%A4%B0"
+    },
+    {
+      "id": "5114",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%9A%E0%A5%80%E0%A4%A8%E0%A5%80-%E0%A4%A4%E0%A4%BF%E0%A4%AC%E0%A5%8D%E0%A4%AC%E0%A4%A4%E0%A5%80%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE-%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0"
+    },
+    {
+      "id": "5346",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A6%20%E0%A4%9F%E0%A5%82%20%E0%A4%9F%E0%A4%BE%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%B8"
+    },
+    {
+      "id": "5062",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A5%88%E0%A4%AB%E0%A4%BC%E0%A5%80%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%B8"
+    },
+    {
+      "id": "5070",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B8"
+    },
+    {
+      "id": "5075",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%AA%E0%A4%BF%E0%A4%A1"
+    },
+    {
+      "id": "5370",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%87%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AB%E0%A4%B2%20%E0%A4%95%E0%A5%87%20%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A4%BE%E0%A4%B0%20%E0%A4%A6%E0%A5%87%E0%A4%B6%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80"
+    },
+    {
+      "id": "5138",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%9A%E0%A5%80%E0%A4%A8%20%E0%A4%AF%E0%A5%82%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A5%80%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE"
+    },
+    {
+      "id": "5337",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A5%87%E0%A4%97"
+    },
+    {
+      "id": "5060",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B8%E0%A4%BF%E0%A4%AB%E0%A4%BC%E0%A5%8B%E0%A4%A8%E0%A5%80"
+    },
+    {
+      "id": "5056",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AA%E0%A5%8B%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A1%E0%A4%A8"
+    },
+    {
+      "id": "5088",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%A5%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B5%E0%A5%87%E0%A4%A6%20%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE"
+    },
+    {
+      "id": "5159",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A5%88%E0%A4%B0%E0%A5%80%20%E0%A4%AA%E0%A5%89%E0%A4%9F%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%85%E0%A4%9C%E0%A4%BC%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%AC%E0%A4%BE%E0%A4%A8%20%E0%A4%95%E0%A4%BE%20%E0%A4%95%E0%A4%BC%E0%A5%88%E0%A4%A6%E0%A5%80"
+    },
+    {
+      "id": "5215",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%95"
+    },
+    {
+      "id": "5072",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A5%82%E0%A4%9F%E0%A5%8B"
+    },
+    {
+      "id": "5193",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%97%E0%A5%8C%E0%A4%A4%E0%A4%AE%20%E0%A4%AC%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A7"
+    },
+    {
+      "id": "5086",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%A3-%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A5%8D%E0%A4%A5"
+    },
+    {
+      "id": "5125",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A6%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%BE"
+    },
+    {
+      "id": "5304",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A6%20%E0%A4%B2%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%A1%20%E0%A4%91%E0%A4%AB%E0%A4%BC%20%E0%A4%A6%20%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B8"
+    },
+    {
+      "id": "5347",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A6%20%E0%A4%B0%E0%A4%BF%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%A8%20%E0%A4%91%E0%A4%AB%E0%A4%BC%20%E0%A4%A6%20%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97"
+    },
+    {
+      "id": "5026",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A5%87%E0%A4%B2%E0%A5%81%E0%A4%97%E0%A5%82%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE"
+    },
+    {
+      "id": "5040",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%97%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE"
+    },
+    {
+      "id": "5074",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B5%E0%A4%B0%E0%A5%81%E0%A4%A3%20%28%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%29"
+    },
+    {
+      "id": "5252",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%97%E0%A4%A2%E0%A4%BC"
+    },
+    {
+      "id": "5078",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BF%E0%A4%B0%E0%A5%80%E0%A4%B8"
+    },
+    {
+      "id": "5061",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%AF%E0%A4%BE"
+    },
+    {
+      "id": "5077",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%81%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%B0"
+    },
+    {
+      "id": "5051",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%8F%E0%A4%B0%E0%A5%80%E0%A4%B8"
+    },
+    {
+      "id": "5063",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%90%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%A1%E0%A4%BE%E0%A4%87%E0%A4%9F%E0%A5%80"
+    },
+    {
+      "id": "5110",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B0%E0%A5%8B%E0%A4%AE%E0%A4%A8%20%E0%A4%B2%E0%A4%BF%E0%A4%AA%E0%A4%BF"
+    },
+    {
+      "id": "5190",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%9C%E0%A4%BC%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%AC%E0%A4%BE%E0%A4%A8"
+    },
+    {
+      "id": "5058",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%AE%E0%A4%BF%E0%A4%B8"
+    },
+    {
+      "id": "5344",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A6%20%E0%A4%AB%E0%A5%85%E0%A4%B2%E0%A5%8B%E0%A4%B6%E0%A4%BF%E0%A4%AA%20%E0%A4%91%E0%A4%AB%E0%A4%BC%20%E0%A4%A6%20%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%97"
+    },
+    {
+      "id": "5039",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B0%E0%A5%82%E0%A4%B8%E0%A5%80%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE"
+    },
+    {
+      "id": "5160",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A5%88%E0%A4%B0%E0%A5%80%20%E0%A4%AA%E0%A5%89%E0%A4%9F%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%86%E0%A4%97%20%E0%A4%95%E0%A4%BE%20%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%BE"
+    },
+    {
+      "id": "5169",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A4%BE%E0%A4%A6%E0%A5%82"
+    },
+    {
+      "id": "5135",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A4%BE%E0%A4%A6%E0%A5%82-%E0%A4%9F%E0%A5%8B%E0%A4%A8%E0%A4%BE"
+    },
+    {
+      "id": "5184",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%A1%E0%A4%BF%E0%A4%9A"
+    },
+    {
+      "id": "5117",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A5%80"
+    },
+    {
+      "id": "5219",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AF%20%E0%A4%A7%E0%A5%8D%E0%A4%B5%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%95%20%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%A3%E0%A4%AE%E0%A4%BE%E0%A4%B2%E0%A4%BE"
+    },
+    {
+      "id": "5115",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A5%80-%E0%A4%B9%E0%A4%BE%E0%A4%AE%E0%A5%80%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE-%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0"
+    },
+    {
+      "id": "5057",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%A5%E0%A5%80%E0%A4%A8%E0%A4%BE"
+    },
+    {
+      "id": "5260",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A5%88%E0%A4%97%E0%A5%80"
+    },
+    {
+      "id": "5128",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A4%BC%E0%A4%B0%E0%A4%A5%E0%A5%81%E0%A4%B6%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0"
+    },
+    {
+      "id": "5393",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B9%E0%A4%AE%E0%A4%A6%E0%A4%A8%E0%A4%97%E0%A4%B0"
+    },
+    {
+      "id": "5094",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A5%87%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%8D%E0%A4%B0%20%E0%A4%AF%E0%A4%BE%E0%A4%A6%E0%A4%B5"
+    },
+    {
+      "id": "5372",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE"
+    },
+    {
+      "id": "5205",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%81%E0%A4%A8%E0%A5%8D%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%B8%E0%A5%80%20%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE"
+    },
+    {
+      "id": "5208",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%B0%E0%A4%B2%20%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A4%BC%E0%A5%80"
+    },
+    {
+      "id": "5041",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%9A%E0%A5%80%E0%A4%A8%E0%A5%80%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE"
+    },
+    {
+      "id": "5257",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A5%8B%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%B0%E0%A4%AA%E0%A5%81%E0%A4%B0"
+    },
+    {
+      "id": "5130",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B9%E0%A5%81%E0%A4%B0%E0%A4%BE%20%E0%A4%AE%E0%A4%9C%E0%A4%BC%E0%A5%8D%E0%A4%A6%E0%A4%BE"
+    },
+    {
+      "id": "5126",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A5%82%E0%A4%B8%E0%A4%BE"
+    },
+    {
+      "id": "5377",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AC%E0%A4%BE%E0%A4%98"
+    },
+    {
+      "id": "5087",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%86%E0%A4%B0%E0%A4%A3%E0%A5%8D%E0%A4%AF%E0%A4%95"
+    },
+    {
+      "id": "5356",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AC%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%87%E0%A4%AF%E0%A4%BE%20%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80"
+    },
+    {
+      "id": "5232",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A4%B2%E0%A4%82%E0%A4%A7%E0%A4%B0"
+    },
+    {
+      "id": "5253",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%AC%E0%A5%8B%E0%A4%B9%E0%A4%B0"
+    },
+    {
+      "id": "5054",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%A8%E0%A5%8B%E0%A4%B8"
+    },
+    {
+      "id": "5295",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A4%97%E0%A4%A6%E0%A5%80%E0%A4%B6%20%E0%A4%9A%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%8D%E0%A4%B0%20%E0%A4%AC%E0%A4%B8%E0%A5%81"
+    },
+    {
+      "id": "5141",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%86%E0%A4%A7%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%95%20%E0%A4%AF%E0%A5%82%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A5%80%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE"
+    },
+    {
+      "id": "5147",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A5%88%E0%A4%B0%E0%A5%80%20%E0%A4%AA%E0%A5%89%E0%A4%9F%E0%A4%B0%20%28%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%29"
+    },
+    {
+      "id": "5318",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%BC%E0%A5%81%E0%A4%A4%E0%A5%81%E0%A4%AC%20%E0%A4%AE%E0%A5%80%E0%A4%A8%E0%A4%BE%E0%A4%B0"
+    },
+    {
+      "id": "5157",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A5%88%E0%A4%B0%E0%A5%80%20%E0%A4%AA%E0%A5%89%E0%A4%9F%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%B0%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%AF%E0%A5%80%20%E0%A4%A4%E0%A4%B9%E0%A4%96%E0%A4%BC%E0%A4%BE%E0%A4%A8%E0%A4%BE"
+    },
+    {
+      "id": "5331",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A5%81%E0%A4%97%E0%A4%BC%E0%A4%B2%20%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A5%8D%E0%A4%AF"
+    },
+    {
+      "id": "5134",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B6%E0%A5%88%E0%A4%A4%E0%A4%BE%E0%A4%A8"
+    },
+    {
+      "id": "5177",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%97%E0%A4%B2%E0%A5%82"
+    },
+    {
+      "id": "5388",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AC%E0%A4%BE%E0%A4%A2%E0%A4%BC%20%E0%A4%95%E0%A5%87%20%E0%A4%B5%E0%A4%95%E0%A5%8D%E0%A4%A4%20%E0%A4%B8%E0%A4%BE%E0%A4%B5%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A5%80"
+    },
+    {
+      "id": "5068",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%B2%E0%A5%8B%E0%A4%B0%E0%A4%BE"
+    },
+    {
+      "id": "5161",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A5%88%E0%A4%B0%E0%A5%80%20%E0%A4%AA%E0%A5%89%E0%A4%9F%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%82%E0%A4%9B%E0%A5%80%20%E0%A4%95%E0%A4%BE%20%E0%A4%B8%E0%A4%AE%E0%A5%82%E0%A4%B9"
+    },
+    {
+      "id": "5336",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%AE%E0%A4%B0%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80"
+    },
+    {
+      "id": "5064",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%82%E0%A4%A8%E0%A5%8B"
+    },
+    {
+      "id": "5408",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%AC%E0%A4%BE%E0%A4%88%20%E0%A4%96%E0%A4%BE%E0%A4%A8%E0%A5%8B%E0%A4%B2%E0%A4%95%E0%A4%B0"
+    },
+    {
+      "id": "5181",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B8"
+    },
+    {
+      "id": "5220",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B2%E0%A4%BF%E0%A4%AA%E0%A4%BF"
+    },
+    {
+      "id": "5127",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A4%BE%E0%A4%AA%E0%A4%BE%E0%A4%A8%E0%A5%80%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE"
+    },
+    {
+      "id": "5132",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B6%E0%A5%88%E0%A4%A4%E0%A4%BE%E0%A4%A8%E0%A5%80%20%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE"
+    },
+    {
+      "id": "5254",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%20%E0%A4%95%E0%A4%BE%20%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%9C%E0%A4%A8"
+    },
+    {
+      "id": "5237",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0"
+    },
+    {
+      "id": "5329",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B0%E0%A4%AC"
+    },
+    {
+      "id": "5172",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B0%E0%A5%89%E0%A4%A8%20%E0%A4%B5%E0%A5%80%E0%A4%9C%E0%A4%BC%E0%A5%8D%E0%A4%B2%E0%A5%80"
+    },
+    {
+      "id": "5158",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A5%88%E0%A4%B0%E0%A5%80%20%E0%A4%AA%E0%A5%89%E0%A4%9F%E0%A4%B0"
+    },
+    {
+      "id": "5302",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%87%E0%A5%B0%E0%A4%86%E0%A4%B0%E0%A5%B0%E0%A4%86%E0%A4%B0%E0%A5%B0%20%E0%A4%9F%E0%A5%8B%E0%A4%B2%E0%A5%8D%E0%A4%95%E0%A4%BF%E0%A4%A8"
+    },
+    {
+      "id": "5199",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B2%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%8D%E0%A4%AE%E0%A5%80"
+    },
+    {
+      "id": "5049",
+      "split": "train",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%AA%E0%A5%8B%E0%A4%B2%E0%A5%8B"
+    },
+    {
+      "id": "5113",
+      "split": "validation",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AA%E0%A4%82%E0%A4%9C%E0%A4%BE%E0%A4%AC%20%E0%A4%87%E0%A4%82%E0%A4%9C%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%97%20%E0%A4%95%E0%A5%89%E0%A4%B2%E0%A5%87%E0%A4%9C"
+    },
+    {
+      "id": "5111",
+      "split": "validation",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%BE%E0%A4%95%E0%A4%BE%20%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A4%B0%E0%A4%B8%E0%A5%80"
+    },
+    {
+      "id": "5214",
+      "split": "validation",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A4%A4%E0%A4%BE"
+    },
+    {
+      "id": "5170",
+      "split": "validation",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%87%E0%A4%A8%E0%A5%80%20%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%9C%E0%A4%B0"
+    },
+    {
+      "id": "5109",
+      "split": "validation",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B2%E0%A4%BE%E0%A4%A4%E0%A4%BF%E0%A4%A8%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE"
+    },
+    {
+      "id": "5067",
+      "split": "validation",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AB%E0%A4%BC%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%A8%E0%A4%BE"
+    },
+    {
+      "id": "5335",
+      "split": "validation",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A4%BE%E0%A4%B5%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AB%E0%A5%8D%E0%A4%9F"
+    },
+    {
+      "id": "5189",
+      "split": "validation",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A1%E0%A5%8B%E0%A4%B2%E0%A5%8B%E0%A4%B0%E0%A4%BF%E0%A4%B8%20%E0%A4%85%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%9C"
+    },
+    {
+      "id": "5137",
+      "split": "validation",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A1%E0%A4%BE%E0%A4%AF%E0%A4%A8"
+    },
+    {
+      "id": "5162",
+      "split": "validation",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A5%88%E0%A4%B0%E0%A5%80%20%E0%A4%AA%E0%A5%89%E0%A4%9F%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%B9%E0%A4%BE%E0%A4%AB%E0%A4%BC-%E0%A4%AC%E0%A5%8D%E0%A4%B2%E0%A4%A1%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%B8"
+    },
+    {
+      "id": "5151",
+      "split": "validation",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A5%89%E0%A4%97%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B8"
+    },
+    {
+      "id": "5066",
+      "split": "validation",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A1%E0%A4%BE%E0%A4%AF%E0%A4%A8%E0%A4%BE"
+    },
+    {
+      "id": "5155",
+      "split": "validation",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A5%88%E0%A4%B0%E0%A5%80%20%E0%A4%AA%E0%A5%89%E0%A4%9F%E0%A4%B0%20%E0%A4%94%E0%A4%B0%20%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A4%B8%20%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%A5%E0%A4%B0"
+    },
+    {
+      "id": "5180",
+      "split": "validation",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A5%87%E0%A4%B0%E0%A4%B8%20%E0%A4%B8%E0%A5%8D%E0%A4%A8%E0%A5%87%E0%A4%AA"
+    },
+    {
+      "id": "5098",
+      "split": "validation",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%BE%20%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE"
+    },
+    {
+      "id": "5173",
+      "split": "validation",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B2%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%A1%20%E0%A4%B5%E0%A5%8B%E0%A4%B2%E0%A5%8D%E0%A4%A1%E0%A5%87%E0%A4%AE%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%9F"
+    },
+    {
+      "id": "5038",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%A8%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE"
+    },
+    {
+      "id": "5053",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A5%87%E0%A4%A1%E0%A5%80%E0%A4%B8"
+    },
+    {
+      "id": "5059",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A1%E0%A4%BF%E0%A4%AE%E0%A5%80%E0%A4%9F%E0%A4%B0"
+    },
+    {
+      "id": "5082",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE"
+    },
+    {
+      "id": "5071",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%B0%E0%A5%80"
+    },
+    {
+      "id": "5209",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%87%E0%A4%A4%E0%A4%BE%E0%A4%B2%E0%A4%B5%E0%A5%80%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE"
+    },
+    {
+      "id": "5203",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BE%E0%A4%93%20%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE"
+    },
+    {
+      "id": "5019",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%AE%E0%A4%BF%E0%A4%B2"
+    },
+    {
+      "id": "5144",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%87%E0%A5%B0%20%E0%A4%95%E0%A5%87%E0%A5%B0%20%E0%A4%B0%E0%A5%8B%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%97"
+    },
+    {
+      "id": "5106",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A5%87%E0%A4%A8%E0%A5%80%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE"
+    },
+    {
+      "id": "5167",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A4%BE%E0%A4%A6%E0%A5%82%E0%A4%97%E0%A4%B0"
+    },
+    {
+      "id": "5256",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B0%E0%A5%82%E0%A4%AA%E0%A4%A8%E0%A4%97%E0%A4%B0"
+    },
+    {
+      "id": "5357",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%BE%E0%A4%9C%E0%A5%8B%E0%A4%B2%20%E0%A4%A6%E0%A5%87%E0%A4%B5%E0%A4%97%E0%A4%A8"
+    },
+    {
+      "id": "5090",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF"
+    },
+    {
+      "id": "5186",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%97%E0%A5%81%E0%A4%AA%E0%A5%8D%E0%A4%A4-%E0%A4%95%E0%A4%B2%E0%A4%BE%E0%A4%93%E0%A4%82%20%E0%A4%B8%E0%A5%87%20%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE"
+    },
+    {
+      "id": "5183",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A4%BE%E0%A4%A6%E0%A5%81%E0%A4%88%20%E0%A4%95%E0%A4%BE%E0%A4%A2%E0%A4%BC%E0%A5%87"
+    },
+    {
+      "id": "5076",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AC%E0%A5%88%E0%A4%95%E0%A5%8D%E0%A4%95%E0%A4%B8"
+    },
+    {
+      "id": "5097",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AF%E0%A4%B9%E0%A5%8B%E0%A4%B5%E0%A4%BE"
+    },
+    {
+      "id": "5309",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%20%28%E0%A4%9A%E0%A5%88%E0%A4%A8%E0%A4%B2%29"
+    },
+    {
+      "id": "5048",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A1%E0%A4%BE%E0%A4%AF%E0%A5%8B%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%B8%E0%A4%B8"
+    },
+    {
+      "id": "5201",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B6%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A5%8B%20%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE"
+    },
+    {
+      "id": "5027",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A8%E0%A4%A1%E0%A4%BC"
+    },
+    {
+      "id": "5052",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%B9%E0%A4%B0%E0%A4%AE%E0%A5%80%E0%A4%B8"
+    },
+    {
+      "id": "5029",
+      "split": "test",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE"
+    }
+  ],
+  "sha256": "1725756a8bdb17c45610cdfb59b361a622f703e3083327a5e120c4c770a2dc90"
+}

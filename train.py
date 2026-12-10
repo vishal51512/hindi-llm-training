@@ -52,6 +52,8 @@ def train(args):
         input=str(text_path), model_prefix=str(prefix),
         vocab_size=args.vocab_size, model_type="bpe", hard_vocab_limit=False,
         shuffle_input_sentence=False, num_threads=1,
+        byte_fallback=args.byte_fallback,
+        normalization_rule_name="identity" if args.byte_fallback else "nmt_nfkc",
         pad_id=3, unk_id=0, bos_id=1, eos_id=2, minloglevel=2,
     )
     tokenizer = spm.SentencePieceProcessor(model_file=str(prefix) + ".model")
@@ -108,6 +110,8 @@ def parser():
     p.add_argument("--data", default="examples/hindi_smoke.jsonl")
     p.add_argument("--output", required=True, help="A new run directory")
     p.add_argument("--vocab-size", type=int, default=16000)
+    p.add_argument("--byte-fallback", action="store_true",
+                   help="Use identity normalization and a UTF-8 fallback for rare characters")
     p.add_argument("--width", type=int, default=256)
     p.add_argument("--heads", type=int, default=8)
     p.add_argument("--layers", type=int, default=6)
