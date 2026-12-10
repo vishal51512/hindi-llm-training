@@ -82,6 +82,12 @@ a coherent completion. Other prompts such as `बारिश के बाद` 
 showed the same limitation. This result is useful as a pipeline check, not a
 quality claim for the legacy checkpoint.
 
+## Hindi quality and CPU benchmark
+
+See the [measured pilot and reproduction commands](docs/cpu-benchmark.md).
+The benchmark compares two HindiGPT sizes on the same training data and adds
+a public-model reference for held-out Hindi text and CPU inference speed.
+
 ## Optional: retrain with uploaded documents
 
 Put only text you have permission to train on into `uploads/`. The watcher
