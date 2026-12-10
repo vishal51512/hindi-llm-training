@@ -88,6 +88,12 @@ See the [measured pilot and reproduction commands](docs/cpu-benchmark.md).
 The benchmark compares two HindiGPT sizes on the same training data and adds
 a public-model reference for held-out Hindi text and CPU inference speed.
 
+## Three-seed quality experiment
+
+See [the quality milestone](docs/quality-milestone.md) for a larger
+deduplicated Hindi corpus, a byte-fallback tokenizer, and comparison against
+unigram and bigram baselines.
+
 ## Optional: retrain with uploaded documents
 
 Put only text you have permission to train on into `uploads/`. The watcher
