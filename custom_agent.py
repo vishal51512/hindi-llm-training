@@ -1,161 +1,102 @@
+"""Watch local uploads and train versioned model/tokenizer pairs."""
 import argparse
+import hashlib
 import json
+from pathlib import Path
 import subprocess
+import sys
+import tempfile
 import time
 import zipfile
-from pathlib import Path
-from xml.etree import ElementTree as ET
+from xml.etree import ElementTree
+
+from lm_data import read_documents
+
+ROOT = Path(__file__).resolve().parent
+SUPPORTED = {".txt", ".pdf", ".docx"}
 
 
-SUPPORTED_EXTENSIONS = {".txt", ".pdf", ".docx"}
-
-
-def extract_txt(file_path: Path) -> str:
-    return file_path.read_text(encoding="utf-8", errors="ignore")
-
-
-def extract_pdf(file_path: Path) -> str:
-    try:
-        from pypdf import PdfReader
-    except ImportError as exc:
-        raise RuntimeError(
-            "PDF support requires pypdf. Install it with: pip install pypdf"
-        ) from exc
-
-    reader = PdfReader(str(file_path))
-    pages = [page.extract_text() or "" for page in reader.pages]
-    return "\n".join(pages)
-
-
-def extract_docx(file_path: Path) -> str:
-    with zipfile.ZipFile(file_path) as archive:
-        xml_bytes = archive.read("word/document.xml")
-
-    root = ET.fromstring(xml_bytes)
-    text_nodes = root.findall(".//{http://schemas.openxmlformats.org/wordprocessingml/2006/main}t")
-    return " ".join(node.text for node in text_nodes if node.text)
-
-
-def extract_text(file_path: Path) -> str:
-    suffix = file_path.suffix.lower()
-
+def extract_text(path):
+    suffix = path.suffix.lower()
     if suffix == ".txt":
-        return extract_txt(file_path)
+        return path.read_text(encoding="utf-8")
     if suffix == ".pdf":
-        return extract_pdf(file_path)
+        from pypdf import PdfReader
+        return "\n".join(page.extract_text() or "" for page in PdfReader(str(path)).pages)
     if suffix == ".docx":
-        return extract_docx(file_path)
-
-    raise ValueError(f"Unsupported file format: {file_path.suffix}")
-
-
-def load_processed(state_file: Path) -> set[str]:
-    if not state_file.exists():
-        return set()
-    return set(json.loads(state_file.read_text(encoding="utf-8")))
+        with zipfile.ZipFile(path) as archive:
+            root = ElementTree.fromstring(archive.read("word/document.xml"))
+        return " ".join(node.text or "" for node in root.iter()
+                        if node.tag.endswith("}t"))
+    raise ValueError(f"Unsupported document: {path.name}")
 
 
-def save_processed(state_file: Path, processed: set[str]) -> None:
-    state_file.parent.mkdir(parents=True, exist_ok=True)
-    state_file.write_text(
-        json.dumps(sorted(processed), ensure_ascii=False, indent=2),
-        encoding="utf-8",
-    )
-
-
-def append_to_corpus(corpus_path: Path, text: str) -> None:
-    corpus_path.parent.mkdir(parents=True, exist_ok=True)
-    with corpus_path.open("a", encoding="utf-8") as corpus:
-        corpus.write(text.strip() + "\n")
-
-
-def run_training_pipeline(project_root: Path) -> None:
-    subprocess.run(
-        ["python", str(project_root / "tokenizer_train.py")],
-        cwd=project_root,
-        check=True,
-    )
-    subprocess.run(
-        ["python", str(project_root / "train.py")],
-        cwd=project_root,
-        check=True,
-    )
-
-
-def process_new_files(
-    uploads_dir: Path,
-    corpus_path: Path,
-    state_file: Path,
-    project_root: Path,
-) -> bool:
-    processed = load_processed(state_file)
-    candidates = sorted(
-        file_path for file_path in uploads_dir.iterdir()
-        if file_path.is_file() and file_path.suffix.lower() in SUPPORTED_EXTENSIONS
-    )
-
-    new_files = [file_path for file_path in candidates if str(file_path) not in processed]
-    if not new_files:
-        return False
-
-    print(f"Found {len(new_files)} new file(s). Updating corpus...")
-
-    for file_path in new_files:
-        text = extract_text(file_path).strip()
-        if not text:
-            print(f"Skipping empty file: {file_path.name}")
-            processed.add(str(file_path))
+def snapshot(data_path, uploads):
+    groups = read_documents(data_path)
+    records = [{"id": f"base-{split}-{i}", "split": split, "text": text}
+               for split, docs in groups.items() for i, text in enumerate(docs)]
+    seen = {record["text"] for record in records}
+    for path in sorted(uploads.iterdir()):
+        if not path.is_file() or path.is_symlink() or path.suffix.lower() not in SUPPORTED:
             continue
+        text = " ".join(extract_text(path).split())
+        if text and text not in seen:
+            seen.add(text)
+            doc_id = hashlib.sha256(text.encode("utf-8")).hexdigest()
+            records.append({"id": f"upload-{doc_id}", "split": "train", "text": text})
+    content = "".join(json.dumps(rec, ensure_ascii=False) + "\n" for rec in records)
+    return content, sum(rec["id"].startswith("upload-") for rec in records)
 
-        append_to_corpus(corpus_path, text)
-        processed.add(str(file_path))
-        print(f"Added text from: {file_path.name}")
 
-    save_processed(state_file, processed)
-
-    print("Starting tokenizer + model training...")
-    run_training_pipeline(project_root)
-    print("Training completed.")
-
+def run_once(args):
+    content, uploads = snapshot(args.data, args.uploads_dir)
+    if not uploads:
+        return False
+    signature = hashlib.sha256(("tiny" if args.tiny else "default").encode() + content.encode()).hexdigest()
+    marker = args.output / "latest.json"
+    if marker.exists():
+        state = json.loads(marker.read_text(encoding="utf-8"))
+        if state["dataset_sha256"] == signature and (Path(state["run_dir"]) / "metrics.json").is_file():
+            return False
+    version = Path(tempfile.mkdtemp(prefix="run-", dir=args.output))
+    corpus = version / "documents.jsonl"
+    corpus.write_text(content, encoding="utf-8")
+    run_dir = version / "model"
+    cmd = [sys.executable, str(ROOT / "train.py"), "--data", str(corpus), "--output", str(run_dir)]
+    if args.tiny:
+        cmd += ["--width", "32", "--heads", "4", "--layers", "2", "--seq-len", "32",
+                "--vocab-size", "256", "--epochs", "1", "--device", "cpu"]
+    subprocess.run(cmd, check=True)
+    temp_marker = version / "latest.json"
+    temp_marker.write_text(json.dumps({"dataset_sha256": signature, "run_dir": str(run_dir),
+                                      "upload_documents": uploads}, indent=2), encoding="utf-8")
+    temp_marker.replace(marker)
+    print(f"Published run with {uploads} unique uploaded document(s): {run_dir}")
     return True
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser(
-        description="Custom auto-train agent for uploaded documents."
-    )
-    parser.add_argument("--uploads-dir", default="uploads")
-    parser.add_argument("--corpus-path", default="data/hindi_corpus.txt")
-    parser.add_argument("--state-file", default=".agent_state/processed_files.json")
-    parser.add_argument("--poll-seconds", type=int, default=20)
-    parser.add_argument("--run-once", action="store_true")
-    args = parser.parse_args()
-
-    project_root = Path(__file__).resolve().parent
-    uploads_dir = (project_root / args.uploads_dir).resolve()
-    corpus_path = (project_root / args.corpus_path).resolve()
-    state_file = (project_root / args.state_file).resolve()
-
-    uploads_dir.mkdir(parents=True, exist_ok=True)
-
-    print(f"Watching uploads in: {uploads_dir}")
-    print(f"Corpus path: {corpus_path}")
-    print(f"Polling every {args.poll_seconds} seconds")
-
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--data", type=Path, required=True, help="Base JSONL with preassigned splits")
+    p.add_argument("--uploads-dir", type=Path, default=Path("uploads"))
+    p.add_argument("--output", type=Path, default=Path("runs/watcher"))
+    p.add_argument("--poll-seconds", type=int, default=20)
+    p.add_argument("--run-once", action="store_true")
+    p.add_argument("--tiny", action="store_true", help="CPU smoke-test configuration")
+    args = p.parse_args()
+    if args.poll_seconds < 1:
+        p.error("poll-seconds must be positive.")
+    args.output = args.output.resolve()
+    args.output.mkdir(parents=True, exist_ok=True)
+    args.uploads_dir.mkdir(parents=True, exist_ok=True)
+    if args.run_once:
+        run_once(args)
+        return
     while True:
         try:
-            process_new_files(
-                uploads_dir=uploads_dir,
-                corpus_path=corpus_path,
-                state_file=state_file,
-                project_root=project_root,
-            )
-        except Exception as exc:
-            print(f"Agent error: {exc}")
-
-        if args.run_once:
-            break
-
+            run_once(args)
+        except (OSError, ValueError, ImportError, KeyError, subprocess.CalledProcessError) as exc:
+            print(f"Training deferred: {exc}", file=sys.stderr)
         time.sleep(args.poll_seconds)
 
 

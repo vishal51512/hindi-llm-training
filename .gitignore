@@ -1,1 +1,8 @@
 data/
+runs/
+uploads/
+.agent_state/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
